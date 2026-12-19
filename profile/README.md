@@ -1,5 +1,5 @@
-<img src="banner.svg" alt="KrossBTC-Finance: Organization name held for KrossBTC Finance" width="100%">
+<img src="banner.svg" alt="KrossBTC-Finance: Bitcoin DeFi by Kamal" width="100%">
 
-KrossBTC-Finance is an organization name held for KrossBTC Finance. Current projects live at [kamalbuilds](https://github.com/kamalbuilds) and [CryptoInnovators](https://github.com/CryptoInnovators).
+Bitcoin DeFi by Kamal. Start with [Bitlend](https://github.com/kamalbuilds/Bitlend), a trustless BTC lending protocol on exSat. More projects live at [kamalbuilds](https://github.com/kamalbuilds).
 
 Built by [Kamal](https://github.com/kamalbuilds).
